@@ -19,10 +19,12 @@
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript 5" />
   <img src="https://img.shields.io/badge/License-MIT-0F766E?style=for-the-badge" alt="MIT license" />
   <img src="https://img.shields.io/badge/APSEC%202026-Tool%20Demo%20%C2%B7%20accepted-0E2A36?style=for-the-badge" alt="APSEC 2026 Tool Demonstration, accepted for presentation" />
+  <a href="https://www.youtube.com/watch?v=_kYqodsThgw"><img src="https://img.shields.io/badge/Demo%20video-YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="Watch the APSEC 2026 demo video on YouTube" /></a>
 </p>
 
 <p align="center">
   <a href="#quick-start"><strong>Quick start</strong></a> ·
+  <a href="https://www.youtube.com/watch?v=_kYqodsThgw">Demo video</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#inspect-every-recovery">The report</a> ·
   <a href="#turn-on-llm-assisted-recovery">LLM mode</a> ·
